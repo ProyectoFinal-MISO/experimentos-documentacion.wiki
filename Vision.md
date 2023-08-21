@@ -1,9 +1,7 @@
 |Esfuerzo Estimado|
 |---------|
 |La realización de un cambio o modificación en la aplicación debe suceder en menos de 1 hora / hombre.|
-
 |Cambios o adiciones necesarias para adaptar la aplicación e incursionar en otros países, nuevas monedas, idiomas, etc. deben de tomar un máximo de 2 horas / hombre.|
-
 |Generar cambios para nuevas evaluaciones debe tomar 1 hora / hombre.|
 
 **Diagrama de Contexto**
