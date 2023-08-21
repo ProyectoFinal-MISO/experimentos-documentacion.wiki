@@ -13,5 +13,6 @@
 * [Objetivos](Objetivos)
 * [Restricciones](Restricciones)
 * [Requisitos de calidad](Requisitos-de-calidad)
+* [Riesgos](Riesgos)
 * [Visión](Vision)
 ------------------
