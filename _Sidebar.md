@@ -2,6 +2,7 @@
 * [Acta de constitución](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/EcBW3hmQpRpAoVomYNDoZZUBgLhespQqUM-jJCAUOyBjzg?e=PkF0Ah)
 * [Alcance](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/EdKzCmTBOltFlYVGBM2BtOwBaoctuwlmu8KiJo1pAjtcdQ?e=qPhT4b)
 * [Estrategia de pruebas]()
+* [Visión](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/EU3mkwQ_3ilOrNZo9zSLBpgB120B0ihTYRXH4anv8USlSg?e=E7WZFh)
 ------------------
 
 ### Requerimientos
