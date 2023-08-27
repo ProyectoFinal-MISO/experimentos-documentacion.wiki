@@ -10,7 +10,8 @@
 ------------------
 
 ### Requerimientos
-* [Tablero proyecto](https://proyecto-final-miso26.atlassian.net/projects/ABCJ?selectedItem=com.atlassian.plugins.atlassianconnect-plugin:app.jxl__p#!s/PFfKXgqF)
+* [Backlog](https://proyecto-final-miso-26.atlassian.net/jira/software/projects/ABCJ/boards/1/backlog)
+* [Tablero proyecto](https://proyecto-final-miso-26.atlassian.net/jira/software/projects/ABCJ/boards/1)
 ------------------
 
 ### Arquitectura del sistema
