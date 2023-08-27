@@ -7,6 +7,8 @@
 * [Alcance](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/EdKzCmTBOltFlYVGBM2BtOwBaoctuwlmu8KiJo1pAjtcdQ?e=qPhT4b)
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/ETea9Yo4trxCtECyVglShtgBxcLBKNdusmE3sg7UmrMm-A?e=vKupuU)
 * [Visión](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/EU3mkwQ_3ilOrNZo9zSLBpgB120B0ihTYRXH4anv8USlSg?e=E7WZFh)
+* [Hoja objetivos](https://uniandes-my.sharepoint.com/:p:/g/personal/dc_perezc1_uniandes_edu_co/EUHWtJswIZJJm-fU8LkIMMIBn84-USAPORPYcDvQhAZ0Cg?e=ofjY0L)
+* [Hoja escenarios de actividad](https://uniandes-my.sharepoint.com/:p:/g/personal/dc_perezc1_uniandes_edu_co/EZ6QmwR3dvVHsPq-iiCRgiMBQrwzbwOei0ineBqOajSm8A?e=3dl658)
 ------------------
 
 ### Requerimientos
