@@ -8,7 +8,7 @@
 * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/ETea9Yo4trxCtECyVglShtgBxcLBKNdusmE3sg7UmrMm-A?e=vKupuU)
 * [Visión](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/EU3mkwQ_3ilOrNZo9zSLBpgB120B0ihTYRXH4anv8USlSg?e=E7WZFh)
 * [Hoja objetivos](https://uniandes-my.sharepoint.com/:p:/g/personal/dc_perezc1_uniandes_edu_co/EUHWtJswIZJJm-fU8LkIMMIBn84-USAPORPYcDvQhAZ0Cg?e=ofjY0L)
-* [Hoja escenarios de calidad](https://uniandes-my.sharepoint.com/:p:/g/personal/dc_perezc1_uniandes_edu_co/EZ6QmwR3dvVHsPq-iiCRgiMBQrwzbwOei0ineBqOajSm8A?e=3dl658)
+* [Hoja escenarios de calidad](https://uniandes-my.sharepoint.com/:p:/g/personal/jm_riveraa_uniandes_edu_co/EZLv1JlS0ftLuoi0PO543KwBxrZ2BD_WgSxKlLXCLYDZFg?e=XFQcPE&nav=eyJzSWQiOjMwNiwiY0lkIjoxNTcxODQ4MzQ1fQ)
 * [Velocidad del equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/dc_perezc1_uniandes_edu_co/EbEQ25v9C5tHkfBzlwde6YIBZuhUhaQ93ij2fgofm2aAzQ?e=HuJvdQ)
 ------------------
 
