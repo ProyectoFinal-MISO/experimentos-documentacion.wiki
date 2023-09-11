@@ -10,6 +10,8 @@
 * [Hoja objetivos](https://uniandes-my.sharepoint.com/:p:/g/personal/dc_perezc1_uniandes_edu_co/EUHWtJswIZJJm-fU8LkIMMIBn84-USAPORPYcDvQhAZ0Cg?e=ofjY0L)
 * [Hoja escenarios de calidad](https://uniandes-my.sharepoint.com/:p:/g/personal/jm_riveraa_uniandes_edu_co/EZLv1JlS0ftLuoi0PO543KwBxrZ2BD_WgSxKlLXCLYDZFg?e=XFQcPE&nav=eyJzSWQiOjMwNiwiY0lkIjoxNTcxODQ4MzQ1fQ)
 * [Velocidad del equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/dc_perezc1_uniandes_edu_co/EbEQ25v9C5tHkfBzlwde6YIBZuhUhaQ93ij2fgofm2aAzQ?e=HuJvdQ)
+* [Hoja de Arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/jm_riveraa_uniandes_edu_co/EbhB2ARfpxpAuxhym7aTOacBkOhszDvmg_p6YOaGP_Tocg?e=Uy4AEh)
+* [Experimentos de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/jm_riveraa_uniandes_edu_co/EQllqYpY1nZDszV5Wwh6KrIBNddc0oUtpzqguubt9fV0ZA?e=5sNYSP)
 ------------------
 
 ### Requerimientos
