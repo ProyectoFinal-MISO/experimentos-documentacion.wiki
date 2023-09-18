@@ -12,6 +12,7 @@
 * [Velocidad del equipo](https://uniandes-my.sharepoint.com/:x:/g/personal/dc_perezc1_uniandes_edu_co/EbEQ25v9C5tHkfBzlwde6YIBZuhUhaQ93ij2fgofm2aAzQ?e=HuJvdQ)
 * [Hoja de Arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/jm_riveraa_uniandes_edu_co/EbhB2ARfpxpAuxhym7aTOacBkOhszDvmg_p6YOaGP_Tocg?e=Uy4AEh)
 * [Experimentos de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/jm_riveraa_uniandes_edu_co/EQllqYpY1nZDszV5Wwh6KrIBNddc0oUtpzqguubt9fV0ZA?e=5sNYSP)
+* [Análisis de Experimentos de arquitectura](https://uniandes-my.sharepoint.com/:p:/g/personal/jm_riveraa_uniandes_edu_co/ERlV_NxulrJDlQQs-D9B5HgBUDXR7uGAWrg5h-VtQUigGA?e=aduFbN)
 ------------------
 
 ### Requerimientos
