@@ -6,7 +6,7 @@
 
 **Diagrama de Contexto**
 
-![Contexto01](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/assets/99517148/bc283dc8-4209-443a-a074-1da124cd46e8)
+![Contexto](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/wiki/img/ArquiProeyctoFinal-contexto.drawio.png)
 
 **Diagrama de Dominio**
 
@@ -16,8 +16,8 @@
 
 **Diagrama de Componentes**
 
-![Componentes01](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/assets/99517148/b9123ec9-1f00-410f-ac96-9ec7cfa9098a)
+![Componentes01](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/wiki/img/ArquiProeyctoFinal-C&C.drawio.png)
 
 **Diagrama de Despliegue**
 
-![Despliegue01](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/assets/99517148/9291a8a5-cab3-4f8b-bd2b-ae93bb197e42)
+![Despliegue01](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/wiki/img/ArquiProeyctoFinal-Despliegue.drawio.png)
