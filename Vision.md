@@ -10,9 +10,7 @@
 
 **Diagrama de Dominio**
 
-![Dominio01](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/assets/99517148/f33e181d-6745-42ff-ade0-f96b042db193)
-
-![Arquitectura-Dominio drawio (1)](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/assets/99517148/2c88bfc0-1960-4ef3-ac0a-33f51b4fba08)
+![Entidad Relación](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/wiki/img/ArquiProeyctoFinal-Entidad.drawio.png)
 
 **Diagrama de Componentes**
 
