@@ -27,3 +27,9 @@
 * [Riesgos](Riesgos)
 * [Visión](Vision)
 ------------------
+
+### Prototipo
+* [Web](https://www.figma.com/proto/20RyFiMST4Yb15qdgZuD5o/ABC-Jobs?node-id=1-5&scaling=min-zoom&page-id=1%3A2&starting-point-node-id=1%3A5&show-proto-sidebar=1&mode=design&t=n8rY6oSnTNJxEo6e-1)
+* [Mobile](https://www.figma.com/proto/20RyFiMST4Yb15qdgZuD5o/ABC-Jobs?node-id=73-956&starting-point-node-id=10%3A12&scaling=contain&mode=design&t=OqjkcyjB36Qg9Igy-1)
+* [Manual de usuario](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/EfZrjN_8Do5JskvQZO4_ypMBg8cO0stjsIAl5RDhUeMgbQ?e=fVJr0Q)
+------------------
