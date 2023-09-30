@@ -2,7 +2,7 @@
 |---------|
 |El proyecto tomara 7 semanas para desarrollarse|
 |Cada desarrollador le dedicara 12 horas por semana al proyecto|
-|Se contara con 4 Desarrolladores|
+|Se contará con 4 Desarrolladores|
 
 **Diagrama de Contexto**
 
