@@ -6,7 +6,7 @@
 |-------------------------|----------------------------|
 |Daniel Camilo Perez C.   |dc.perezc1@uniandes.edu.co  |
 |Cristian Camilo Rojas E. |c.rojase@uniandes.edu.co    |
-|Jhina Rivera AreValo     |jm.riveraa@uniandes.edu.co |
+|Jhina Rivera Arevalo     |jm.riveraa@uniandes.edu.co |
 |Andres Martin Cantor U.  |am.cantor@uniandes.edu.co |
 
 ### Contexto del problema
