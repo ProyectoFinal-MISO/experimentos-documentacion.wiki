@@ -9,7 +9,11 @@
 ![Contexto](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/wiki/img/ArquiProeyctoFinal-contexto.drawio.png)
 
 **Diagrama de Dominio**
+Diagrama de clases
+![Clases](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/wiki/img/ArquiProeyctoFinal-DominioClase.drawio.png)
 
+**Diagrama de Dominio**
+MER
 ![Entidad Relación](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/wiki/img/ArquiProeyctoFinal-Entidad.drawio.png)
 
 **Diagrama de Componentes**
