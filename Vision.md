@@ -10,7 +10,7 @@
 
 **Diagrama de Dominio**
 Diagrama de clases
-![Clases](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/wiki/img/ArquiProeyctoFinal-DominioClase.drawio.png)
+![Clases](https://github.com/ProyectoFinal-MISO/experimentos-documentacion/wiki/img/ArquiProeyctoFinal-DominioClases.drawio.png)
 
 **Diagrama de Dominio**
 MER
