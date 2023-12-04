@@ -39,3 +39,4 @@
 ### Documentación técnica
 * [Configuración de ambiente](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/Ea-yvcyUOvtAi2UkrRjO_oIBrGuCMyB0a2Q-E1xQ-8Z8rw?e=isw9Y2)
 * [Devops](https://uniandes-my.sharepoint.com/:w:/g/personal/jm_riveraa_uniandes_edu_co/Ea0GiGr_h4tIpAn8RSfcRegB0D0juh_jedmBwzp5Ma8_Zg?e=5jLMdX)
+* [Manual de usuario web](https://uniandes-my.sharepoint.com/:b:/g/personal/jm_riveraa_uniandes_edu_co/EdXdfWuwn9FMpfVUd2pB14gBYNeI7lmjIgVbAFt607SGAQ?e=3nJ7gQ)
